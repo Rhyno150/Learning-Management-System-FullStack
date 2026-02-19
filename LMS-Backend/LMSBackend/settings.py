@@ -14,15 +14,11 @@ from pathlib import Path
 from decouple import config
 from mongoengine import connect
 
-
-# Connect to MongoDB
+# Connect to MongoDB (local development)
 connect(
     db="lms_database",
-    host=config('MONGO_DB_URI'),
-    username=config('MONGO_DB_USERNAME'),
-    password=config('MONGO_DB_PASSWORD'),
-    authentication_source='admin',
-    ssl=True
+    host="mongodb://localhost:27017/lms_database",
+    ssl=False
 )
 
 
