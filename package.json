@@ -15,6 +15,7 @@
     "backend": "cd LMS-Backend && python manage.py runserver",
     "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
     "format": "prettier --write \"**/*.{ts,js,md,css}\""
+    
   },
   "repository": {
     "type": "git",
@@ -36,5 +37,8 @@
   "dependencies": {
     "concurrently": "^9.0.1",
     "prettier": "^3.3.3"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^21.1.4"
   }
 }
